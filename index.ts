@@ -1,3 +1,4 @@
+import { writeFile } from "node:fs/promises";
 import { calendar } from "./calendar.ts";
 
 type CalendarEvent = (typeof calendar.events)[number];
@@ -209,6 +210,6 @@ for (const event of calendar.events) {
 lines.push("END:VCALENDAR");
 
 const ics = `${lines.map(foldLine).join("\r\n")}\r\n`;
-await Bun.write(OUTPUT_PATH, ics);
+await writeFile(OUTPUT_PATH, ics);
 
 console.log(`Wrote ${OUTPUT_PATH} with ${calendar.events.length} events.`);

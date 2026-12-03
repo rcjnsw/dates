@@ -1,11 +1,16 @@
 {
   "name": "dates",
-  "module": "index.ts",
+  "private": true,
   "type": "module",
-  "devDependencies": {
-    "@types/bun": "latest"
+  "engines": {
+    "node": ">=22.18"
   },
-  "peerDependencies": {
+  "scripts": {
+    "build": "node index.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
     "typescript": "^5"
   }
 }
