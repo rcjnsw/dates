@@ -79,6 +79,17 @@ export const calendar: Calendar = {
     },
     {
       type: "one-off",
+      title: "Amazon RoboLeaders",
+      description:
+        "Exhibition sessions: 10:30am–12:15pm and 12:45pm–2:30pm.\nAudience: up to 500 Years 7–8 students across two sessions, along with teachers.\nProvided: exhibition space, power, Wi-Fi, coffee and a light lunch.\nCost: free.",
+      location: "Liverpool Powerhouse, 1 Powerhouse Rd, Casula",
+      schedule: {
+        start: new Date("2026-12-08T10:30:00+11:00"),
+        end: new Date("2026-12-08T14:30:00+11:00"),
+      },
+    },
+    {
+      type: "one-off",
       title: "RCJNSW Sumo Competition",
       description:
         "Arrive at 9:30am. Competitions start at 10:00am and finish at 2:30pm.",
