@@ -102,11 +102,12 @@ export const calendar: Calendar = {
     },
     {
       type: "one-off",
-      title: "RCJNSW Planning Day",
+      title: "RCJNSW Planning Day and Working Bee",
       schedule: {
-        start: new Date("2027-02-06T00:00:00+11:00"),
-        end: new Date("2027-02-06T23:59:59+11:00"),
+        start: new Date("2027-02-13T00:00:00+11:00"),
+        end: new Date("2027-02-13T23:59:59+11:00"),
       },
+      location: "Revesby Workers Club, Revesby NSW",
     },
     {
       type: "one-off",
@@ -129,7 +130,7 @@ export const calendar: Calendar = {
     {
       type: "one-off",
       title: "RCJNSW Student Workshop",
-      location: "TBA (Melrose? MLC?)",
+      location: "TBA (MLC?)",
       schedule: {
         start: new Date("2027-05-15T13:00:00+10:00"),
         end: new Date("2027-05-15T16:00:00+10:00"),
@@ -151,6 +152,17 @@ export const calendar: Calendar = {
       schedule: {
         start: new Date("2027-07-31T00:00:00+10:00"),
         end: new Date("2027-07-31T23:59:59+10:00"),
+      },
+    },
+    {
+      type: "one-off",
+      title: "SUMO Competition",
+      description:
+        "Arrive at 9:30am. Competitions start at 10:00am and finish at 2:30pm.",
+      location: "Trinity College, Summer Hill NSW",
+      schedule: {
+        start: new Date("2027-11-24T09:30:00+11:00"),
+        end: new Date("2027-11-24T14:30:00+11:00"),
       },
     },
   ],
